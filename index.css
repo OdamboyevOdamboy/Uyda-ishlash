@@ -1,0 +1,14 @@
+body{
+  height: 100vh;
+  background: grey;
+  margin: 0;
+}
+.header{
+  width: 100%;
+  background: rgba(88, 88, 88, 0.5);
+  display: flex;
+  justify-content: center;
+  gap: 20vmin;
+  font-size: 4vmin;
+  position: fixed;
+}
